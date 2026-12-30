@@ -1,0 +1,18 @@
+Bu klasöre fotoğrafları aşağıdaki isimlerle koyun (küçük harf, Türkçe karakter yok, .jpg):
+
+Matematik Öğretmenliği bölümü:
+  ders-notlari.jpg     -> el yazısı ders notları
+  konu-ozeti.jpg       -> konu özeti kartı / defter sayfası
+  soru-cozumu.jpg      -> tahtada veya kâğıtta soru çözümü
+  online-ders.jpg      -> online ders dijital tahta ekran görüntüsü
+
+Eğitim Koçluğu bölümü:
+  haftalik-plan.jpg    -> haftalık çalışma planı
+  takip-cizelgesi.jpg  -> çalışma takip çizelgesi
+  deneme-analizi.jpg   -> deneme sınavı analizi
+
+İpuçları:
+- Yatay (4:3) fotoğraf en iyi görünür.
+- Her fotoğraf 500 KB'den küçük olsun (telefonda "orta boy" paylaşmak yeterli).
+- Öğrencinin yüzü, adı veya kişisel bilgisi görünmesin (KVKK).
+- Fotoğraf olmayan kutular sitede "Fotoğraf eklenecek" olarak görünür.
